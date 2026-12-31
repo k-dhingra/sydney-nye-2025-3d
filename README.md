@@ -4,7 +4,7 @@ Fly around Sydney Harbour during the midnight fireworks of 31 December 2025.
 
 **Open it:** https://k-dhingra.github.io/sydney-nye-2025-3d/
 
-It works best on a computer with a graphics card. The first load is about 100 MB and the rest arrives as the show plays. Sound plays from the City of Sydney's official video on YouTube, in step with the 3D show.
+It opens after about 14 MB, then fills in distant buildings and sharper aerial photos while you look around. It is smoothest on a computer with a graphics card. The sound is the fireworks as recorded at Blues Point, without the show's music.
 
 ## What is measured and what is estimated
 
@@ -20,7 +20,7 @@ This is an unofficial project, not connected with the City of Sydney.
 
 ## Sources
 
-- Video used for the fireworks and projections: [Randika Isuru](https://www.youtube.com/watch?v=ZtszjNCfbE8), [WebcamSydney](https://www.youtube.com/watch?v=Uwo5MOrbXEg), [Keith McInnes](https://www.youtube.com/watch?v=aJK8n8x6UOw), [Joe Wing](https://www.youtube.com/watch?v=dRQRmZXmiSk), [Pree Suince](https://www.youtube.com/watch?v=QHd6Lb4HqGc). Bridge light colours and burst types: [City of Sydney](https://www.youtube.com/watch?v=59APC56aml4), which also provides the sound through YouTube's player. Rights in the footage and the projected artwork stay with their owners.
+- Video used for the fireworks and projections: [Randika Isuru](https://www.youtube.com/watch?v=ZtszjNCfbE8), [WebcamSydney](https://www.youtube.com/watch?v=Uwo5MOrbXEg), [Keith McInnes](https://www.youtube.com/watch?v=aJK8n8x6UOw), [Joe Wing](https://www.youtube.com/watch?v=dRQRmZXmiSk), [Pree Suince](https://www.youtube.com/watch?v=QHd6Lb4HqGc). Bridge light colours and burst types: [City of Sydney](https://www.youtube.com/watch?v=59APC56aml4), used for colour only. Sound: recorded at Blues Point by [Randika Isuru](https://www.youtube.com/watch?v=ZtszjNCfbE8). Rights in the footage, the recording and the projected artwork stay with their owners.
 - Buildings, roads, paths and street lamps: Overture Maps Foundation and © OpenStreetMap contributors, available under the [Open Database License](https://www.openstreetmap.org/copyright).
 - Ground height: Geoscience Australia, 5 m lidar elevation model.
 - Aerial photography: © State of New South Wales (Spatial Services).
